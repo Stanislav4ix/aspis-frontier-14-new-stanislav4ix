@@ -1,0 +1,12 @@
+mail-metrics-program-name = ПоштаЗники
+mail-metrics-header = Прибуток від Доставки Пошти
+mail-metrics-opened = Дохід (Розпаковано)
+mail-metrics-expired = Витрати (Простроковано)
+mail-metrics-damaged = Витрати (Пошкоджено)
+mail-metrics-tampered = Витрати (Сфальсифіковано)
+mail-metrics-unopened = Не розпаковано
+mail-metrics-count-header = Пакунків
+mail-metrics-money-header = Кредити
+mail-metrics-total = Загалом
+mail-metrics-progress = {$opened} з {$total} пакунків розпаковано!
+mail-metrics-progress-percent = Коефіцієнт успішності: {$successRate}%
